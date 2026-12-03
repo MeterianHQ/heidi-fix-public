@@ -39,6 +39,7 @@ GitHub at run time, read
 | [Fixes for a pull request](docs/pull-requests.md) | Fix the vulnerable dependencies of a pull request before the merge. |
 | [Security in GitHub Actions](docs/security.md) | How Heidi Fix keeps the write token away from the agent. |
 | [The supported ecosystems](docs/ecosystems.md) | The ecosystems that the scan finds and the ecosystems that Heidi Fix fully supports. |
+| [The SAST rules](docs/sast-rules.md) | The rules that find problems in the source code, by language. |
 | [Use another LLM provider](docs/llm-providers.md) | Use a model of a local Ollama, OpenRouter, or AWS Bedrock. |
 | [Common problems](docs/troubleshooting.md) | The common messages on your computer and in GitHub Actions, and what to do. |
 | [Demos](demos/README.md) | Three demos to run on your computer: two fixes that need a code change, and the repair of a pull request after an upgrade. |
